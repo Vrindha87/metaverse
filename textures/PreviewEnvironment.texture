@@ -1,0 +1,27 @@
+{
+  "modelName": "texture",
+  "name": "office_preview",
+  "identifier": "texture:849660-259c37e3-de89-4c51-87cb-7e94104db2d3",
+  "alphaPremultiplicationMode": "none",
+  "assetLocator": "849661-259c37e3-de89-4c51-87cb-7e94104db2d3.png",
+  "colorEncoding": "linear",
+  "compressionQuality": "high",
+  "coordMapping": "equirectangular",
+  "excludeDuringExport": true,
+  "excludeFromPackage": false,
+  "exportConfigurations": [
+    "textureExportConfig:849663-259c37e3-de89-4c51-87cb-7e94104db2d3",
+    "textureExportConfig:849665-259c37e3-de89-4c51-87cb-7e94104db2d3",
+    "textureExportConfig:849667-259c37e3-de89-4c51-87cb-7e94104db2d3"
+  ],
+  "filter": "bilinear",
+  "hasOfflineMipmaps": false,
+  "height": 256,
+  "importIssues": {},
+  "isExternalAsset": false,
+  "smartTextureTargetSizeLimit": "largest",
+  "targetSize": "largest",
+  "uWrapMode": "repeat",
+  "vWrapMode": "clamp",
+  "width": 512
+}

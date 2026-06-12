@@ -1,0 +1,36 @@
+{
+  "modelName": "texture",
+  "name": "mask2",
+  "identifier": "texture:849206-259c37e3-de89-4c51-87cb-7e94104db2d3",
+  "alphaPremultiplicationMode": "should_premultiply",
+  "assetDataHash": "c36bb3d137920ff7e250bd17b65a9389",
+  "assetLocator": "textures/mask2.jpeg",
+  "colorEncoding": "linear",
+  "compressionQuality": "high",
+  "coordMapping": "none",
+  "excludeDuringExport": false,
+  "excludeFromPackage": false,
+  "filter": "bilinear",
+  "hasOfflineMipmaps": false,
+  "height": 270,
+  "importIssues": {},
+  "isExternalAsset": true,
+  "smartTextureTargetSizeLimit": "largest",
+  "targetSize": "largest",
+  "uWrapMode": "clamp",
+  "vWrapMode": "clamp",
+  "width": 177,
+  "children": [
+    {
+      "modelName": "data_texture_metadata_model",
+      "name": "data_texture_metadata_model0",
+      "assetDataHash": "c36bb3d137920ff7e250bd17b65a9389",
+      "colorCount": 22048,
+      "detectedAlphaChannel": "no_alpha",
+      "detectedOriginalFormat": "jpeg",
+      "entropyOfDistribution": 12.306362436051954,
+      "pixelsHigh": 270,
+      "pixelsWide": 177
+    }
+  ]
+}

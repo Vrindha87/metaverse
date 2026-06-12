@@ -1,0 +1,36 @@
+{
+  "modelName": "texture",
+  "name": "mask full",
+  "identifier": "texture:848722-259c37e3-de89-4c51-87cb-7e94104db2d3",
+  "alphaPremultiplicationMode": "should_premultiply",
+  "assetDataHash": "fafb513b00330f55b21c1a125016ab06",
+  "assetLocator": "textures/mask full.jpeg",
+  "colorEncoding": "linear",
+  "compressionQuality": "high",
+  "coordMapping": "none",
+  "excludeDuringExport": false,
+  "excludeFromPackage": false,
+  "filter": "bilinear",
+  "hasOfflineMipmaps": false,
+  "height": 270,
+  "importIssues": {},
+  "isExternalAsset": true,
+  "smartTextureTargetSizeLimit": "largest",
+  "targetSize": "largest",
+  "uWrapMode": "clamp",
+  "vWrapMode": "clamp",
+  "width": 172,
+  "children": [
+    {
+      "modelName": "data_texture_metadata_model",
+      "name": "data_texture_metadata_model0",
+      "assetDataHash": "fafb513b00330f55b21c1a125016ab06",
+      "colorCount": 4487,
+      "detectedAlphaChannel": "no_alpha",
+      "detectedOriginalFormat": "jpeg",
+      "entropyOfDistribution": 6.265441900353111,
+      "pixelsHigh": 270,
+      "pixelsWide": 172
+    }
+  ]
+}
